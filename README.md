@@ -16,7 +16,7 @@
 
 ## About Me
 
-I'm completing a **BSc in Information Technology at North-West University** and building practical experience across software development and related IT fields.
+I have completed a **BSc in Information Technology at North-West University** and building practical experience across software development engineering and related IT fields.
 
 I enjoy solving problems through code, designing database-driven applications, exploring AI and computer vision, and understanding how systems work from requirements through implementation.
 
