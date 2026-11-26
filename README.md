@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:06B6D4&height=210&section=header&text=Thabo%20Prince%20Motau&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=IT%20Graduate (May 2027) %20%7C%20Aspiring%20Software%20Developer&descAlignY=59&descSize=17" alt="Thabo Prince Motau — IT Graduate(MAy 2027) and aspiring software development engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:06B6D4&height=210&section=header&text=Thabo%20Prince%20Motau&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=IT%20Graduate%20%7C%20Aspiring%20Software%20Developer&descAlignY=59&descSize=17" alt="Thabo Prince Motau — IT Graduate(MAy 2027) and aspiring software development engineer" width="100%" />
 
 <a href="https://thabo-motau-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/thaboprince25/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
