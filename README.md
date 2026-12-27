@@ -117,7 +117,7 @@ The backend implementation is complete and currently working. My focus is now on
 
 ---
 
-### 2. Windows AI Assistant
+### 2. Windows AI Assistant-SashAI
 
 <a href="https://github.com/thabocoolT/Windows-AI-Assistant">
   <img src="https://img.shields.io/badge/Explore%20Repository-Windows%20AI%20Assistant-3776AB?style=for-the-badge&logo=github&logoColor=white" alt="Explore Windows AI Assistant repository" />
@@ -138,7 +138,7 @@ The project evolved from basic voice-command functionality into a more advanced 
 - Wake-word detection and voice interaction.
 - Windows system-control and automation functionality.
 
-**What I learned:** Integrating external AI services, working with voice-processing libraries, structuring Python applications, and connecting desktop interfaces with application logic.
+**Skills gained:** Integrating external AI services, working with voice-processing libraries, structuring Python applications, and connecting desktop interfaces with application logic.
 
 ---
 
